@@ -16,7 +16,7 @@ AI Engineer \| Computer Vision, LLM Agents & Medical Imaging
 Email vhmtri2401@gmail.com or connect on LinkedIn.
 
 - [GitHub](https://github.com/vhmtri2401)
-- [LinkedIn](https://www.linkedin.com/in/tr%C3%AD-v%C3%B5-2a03bb39a/)
+- [LinkedIn](https://www.linkedin.com/in/tri-vo-hoang-minh-2a03bb39a/)
 
 ---
 
