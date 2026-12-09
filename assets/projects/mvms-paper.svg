@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img">
+<rect width="1600" height="900" fill="#1a1714"/>
+<rect x="96" y="104" width="10" height="64" rx="5" fill="#f04a32"/>
+<text x="130" y="152" fill="#b5ab9e" font-family="'Inter Tight', Inter, 'Segoe UI', Arial, sans-serif" font-size="40" font-weight="600" text-anchor="start">First author · under review at CMPB</text>
+<text x="96" y="330" fill="#f1eadf" font-family="'Inter Tight', Inter, 'Segoe UI', Arial, sans-serif" font-size="132" font-weight="900" text-anchor="start">AUC 0.954</text>
+<text x="96" y="408" fill="#b5ab9e" font-family="'Inter Tight', Inter, 'Segoe UI', Arial, sans-serif" font-size="40" font-weight="500" text-anchor="start">VinDr-Mammo macro-F1 71.1% · 89.3% accuracy on hospital data</text>
+<rect x="85" y="550" width="320" height="170" rx="22" fill="#24201c" stroke="#433d37" stroke-width="3"/>
+<text x="245" y="626" fill="#f1eadf" font-family="'Inter Tight', Inter, 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">Mammogram</text>
+<text x="245" y="668" fill="#f1eadf" font-family="'Inter Tight', Inter, 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">views</text>
+<path d="M417 635 h20" stroke="#f04a32" stroke-width="5" stroke-linecap="round"/><path d="M433 623 l14 12 l-14 12" fill="none" stroke="#f04a32" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="455" y="550" width="320" height="170" rx="22" fill="#24201c" stroke="#433d37" stroke-width="3"/>
+<text x="615" y="626" fill="#f1eadf" font-family="'Inter Tight', Inter, 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">Superpixel</text>
+<text x="615" y="668" fill="#f1eadf" font-family="'Inter Tight', Inter, 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">graphs</text>
+<path d="M787 635 h20" stroke="#f04a32" stroke-width="5" stroke-linecap="round"/><path d="M803 623 l14 12 l-14 12" fill="none" stroke="#f04a32" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="825" y="550" width="320" height="170" rx="22" fill="#24201c" stroke="#433d37" stroke-width="3"/>
+<text x="985" y="626" fill="#f1eadf" font-family="'Inter Tight', Inter, 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">Graph</text>
+<text x="985" y="668" fill="#f1eadf" font-family="'Inter Tight', Inter, 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">attention</text>
+<path d="M1157 635 h20" stroke="#f04a32" stroke-width="5" stroke-linecap="round"/><path d="M1173 623 l14 12 l-14 12" fill="none" stroke="#f04a32" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1195" y="550" width="320" height="170" rx="22" fill="#f04a32" stroke="#f04a32" stroke-width="3"/>
+<text x="1355" y="647" fill="#ffffff" font-family="'Inter Tight', Inter, 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">BI-RADS A–D</text>
+</svg>

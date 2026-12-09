@@ -1,0 +1,319 @@
+{
+  "$schema": "./config.schema.json",
+  "schema_version": 2,
+  "site": {
+    "base_url": "https://vhmtri2401.github.io/portfolio",
+    "language": "en",
+    "seo": {
+      "title": "Vo Hoang Minh Tri — AI Engineer",
+      "description": "AI Engineer building computer vision for a production line and offline LLM agents. 1st of 2,300 teams at Zalo AI Challenge 2026, 2nd of 1,060 at Zalo AI Challenge 2025, first-author breast density paper under review.",
+      "keywords": [
+        "AI engineer",
+        "computer vision",
+        "anomaly detection",
+        "LLM agents",
+        "LoRA fine-tuning",
+        "medical imaging",
+        "graph neural networks",
+        "Zalo AI Challenge"
+      ],
+      "og_image": "https://avatars.githubusercontent.com/vhmtri2401?s=1200",
+      "og_image_alt": "Portrait of Vo Hoang Minh Tri"
+    }
+  },
+  "person": {
+    "name": "Vo Hoang Minh Tri",
+    "professional_headline": "AI Engineer | Computer Vision, LLM Agents & Medical Imaging",
+    "current_role": "AI Engineer",
+    "organization": "TMS",
+    "location": "Ho Chi Minh City, Viet Nam",
+    "avatar": "https://avatars.githubusercontent.com/vhmtri2401?s=512",
+    "github_username": "vhmtri2401",
+    "focus_areas": [
+      "Computer vision in production",
+      "LLM agents",
+      "Medical imaging"
+    ],
+    "languages": [
+      "Vietnamese",
+      "English"
+    ]
+  },
+  "hero": {
+    "heading": "AI vision & agent builder.",
+    "summary": "I build computer vision that runs on a factory line and LLM agents that run fully offline.",
+    "primary_cta": {
+      "label": "See the work ↓",
+      "url": "#impact"
+    },
+    "secondary_cta": {
+      "label": "Connect on LinkedIn",
+      "url": "https://www.linkedin.com/in/tr%C3%AD-v%C3%B5-2a03bb39a/"
+    },
+    "email": "vhmtri2401@gmail.com",
+    "cards": [
+      {
+        "title": "Vision on the factory line",
+        "text": "Defect detection on 200+ hats a day, part detection and a 2× faster product photo pipeline at TMS.",
+        "url": "#hat-defect-detection"
+      },
+      {
+        "title": "Offline LLM agents",
+        "text": "A 4B tool-calling voice agent on one GPU. 1st of 2,300 teams at Zalo AI Challenge 2026.",
+        "url": "#lifemate-voice-agent"
+      },
+      {
+        "title": "Medical imaging research",
+        "text": "Multi-scale graph neural networks for breast density. First author, under review at CMPB.",
+        "url": "#breast-density-gnn"
+      }
+    ]
+  },
+  "impact_metrics": [
+    {
+      "value": "1st",
+      "accent": " / 2,300",
+      "label": "teams at Zalo AI Challenge 2026"
+    },
+    {
+      "value": "2nd",
+      "accent": " / 1,060",
+      "label": "teams at Zalo AI Challenge 2025"
+    },
+    {
+      "value": "200",
+      "accent": "+",
+      "label": "hats inspected per day by AI on the line"
+    },
+    {
+      "value": "0.954",
+      "accent": " AUC",
+      "label": "breast density GNN, first author"
+    }
+  ],
+  "navigation": [
+    {
+      "label": "Work",
+      "target": "impact"
+    },
+    {
+      "label": "Experience",
+      "target": "experience"
+    },
+    {
+      "label": "Skills",
+      "target": "proof"
+    },
+    {
+      "label": "Code",
+      "target": "work"
+    },
+    {
+      "label": "Contact",
+      "target": "contact"
+    }
+  ],
+  "projects": {
+    "title": "Selected impact",
+    "year_labels": {
+      "2025": "Few-shot drone tracking",
+      "2026": "Production vision, offline agents & research"
+    },
+    "items": [
+      {
+        "id": "lifemate-voice-agent",
+        "name": "LifeMate Voice Agent",
+        "year": "2026",
+        "tags": [
+          "LLM agent",
+          "LoRA fine-tuning",
+          "vLLM"
+        ],
+        "date": "Zalo AI Challenge 2026",
+        "role": "Core agent and LLM fine-tuning, team TrustedAI",
+        "summary": "An offline agent that turns a spoken Vietnamese request into the right tool calls on a phone app, on one RTX 5090 within 30 seconds per request.",
+        "challenge": "Speech recognition makes mistakes and every app names its tools differently, yet the agent has to call the right tool with the right arguments, without any cloud model.",
+        "actions": [
+          "Built the Qwen3.5-4B agent that reads two ASR transcripts, reconciles them in its reasoning and calls the app's tools in a loop, served with vLLM.",
+          "Built an 11.6K-row SFT set from real ASR transcripts, synthetic ASR noise and tools renamed by code, so the model reads each app's tool list instead of memorising names.",
+          "Kept teacher reasoning only when a blind replay reproduced the gold tool calls and final state, then LoRA-fine-tuned the submitted checkpoint.",
+          "Cut SFT dataset rebuilds from 25 minutes to 70 seconds and ran sharded multi-GPU evaluation on Modal B200s."
+        ],
+        "outcomes": [
+          "1st of 2,300 teams · public score 58.84 → 80.20",
+          "+21.4 points over 30+ experiments."
+        ],
+        "featured": true,
+        "media": {
+          "src": "assets/projects/lifemate.svg",
+          "alt": "Pipeline from Vietnamese speech through two ASR transcripts and a Qwen3.5-4B agent to app tool calls",
+          "fit": "contain"
+        },
+        "links": []
+      },
+      {
+        "id": "hat-defect-detection",
+        "name": "Hat defect detection on the production line",
+        "year": "2026",
+        "tags": [
+          "Anomaly detection",
+          "DINOv2",
+          "Production"
+        ],
+        "date": "TMS · production line",
+        "role": "AI Engineer",
+        "summary": "Anomaly detection that runs on the hat production line and shows operators where a defect is.",
+        "challenge": "Defects are rare and varied, so there are not enough defect examples to train a classifier, and the check has to keep up with the line.",
+        "actions": [
+          "Built an anomaly model from good hats only: DINOv2 patch features compared against a k-NN memory bank, with a FoundAD backend.",
+          "Streamed industrial camera frames into a live heatmap so operators see where each defect is."
+        ],
+        "outcomes": [
+          "200+ hats per day at about 20 FPS on the production line."
+        ],
+        "featured": true,
+        "media": {
+          "src": "assets/projects/hat-defect.svg",
+          "alt": "Pipeline from an industrial camera through DINOv2 features and k-NN comparison with good hats to a defect heatmap",
+          "fit": "contain"
+        },
+        "links": []
+      },
+      {
+        "id": "breast-density-gnn",
+        "name": "Multi-Scale GNN for Breast Density Assessment",
+        "year": "2026",
+        "tags": [
+          "Graph neural networks",
+          "Medical imaging",
+          "Ordinal learning"
+        ],
+        "date": "First author · under review at CMPB",
+        "role": "First author",
+        "summary": "A graph neural network that grades breast density (BI-RADS A–D) from mammograms.",
+        "challenge": "Density is a texture pattern spread over the whole breast, and neighbouring BI-RADS grades are easy to confuse.",
+        "actions": [
+          "Built multi-scale superpixel graphs for each mammography view with a shared graph-attention encoder.",
+          "Fused views with mask-aware Lp pooling (+2.0 pp macro-F1 over softmax attention) and trained with ordinal coarse-to-fine supervision."
+        ],
+        "outcomes": [
+          "AUC 0.954 and macro-F1 71.1% on VinDr-Mammo.",
+          "Dense vs. non-dense F1 96.9%; 89.3% accuracy on in-house hospital data."
+        ],
+        "featured": true,
+        "media": {
+          "src": "assets/projects/mvms-paper.svg",
+          "alt": "Pipeline from mammogram views through superpixel graphs and graph attention to BI-RADS density grades",
+          "fit": "contain"
+        },
+        "links": [
+          {
+            "label": "View code",
+            "url": "https://github.com/vhmtri2401/mammo-density-classification"
+          }
+        ]
+      },
+      {
+        "id": "aeroeyes-tracking",
+        "name": "AeroEyes Aerial Target Tracking",
+        "year": "2025",
+        "tags": [
+          "Few-shot detection",
+          "Tracking",
+          "Edge deployment"
+        ],
+        "date": "Zalo AI Challenge 2025",
+        "role": "Team member",
+        "summary": "Drone search and rescue: find and follow an object in drone video from only three reference images.",
+        "challenge": "Targets are small, noisy and often unseen in training, and look-alike objects cause false alarms.",
+        "actions": [
+          "Few-shot YOLOE detector with a frozen backbone, training only the detection head and class embeddings, plus denoising, adaptive resizing and multi-scale inference.",
+          "Streaming tracker: MobileViT-S similarity gating rejects look-alikes, online re-prompting follows appearance changes, and constant-velocity fill bridges missed frames."
+        ],
+        "outcomes": [
+          "2nd of 1,060 teams · deployed on the drone for the live final.",
+          "Public score 0.77."
+        ],
+        "featured": true,
+        "media": {
+          "src": "assets/projects/aeroeyes.svg",
+          "alt": "Pipeline from three reference images through a few-shot YOLOE detector and a similarity gate to a target track",
+          "fit": "contain"
+        },
+        "links": []
+      }
+    ]
+  },
+  "experience": {
+    "title": "Experience",
+    "visible_count": 1,
+    "jobs": [
+      {
+        "company": "TMS",
+        "role": "AI Engineer (Full-time)",
+        "date": "Feb 2026 — Present",
+        "responsibilities": [
+          "Defect detection on the production line: 200+ hats per day at about 20 FPS, with a live heatmap for operators.",
+          "2× faster customer product photos: an automatic pipeline for the 4 photos of each hat rejects bad shots, removes the background and outputs a ready-to-send image; segmentation 2.6× faster on CPU after moving it to OpenVINO.",
+          "Part detection of hat, logo, label and closure across 5 views (YOLOE, mAP50 99.5%), served with ONNX.",
+          "System design of the hat defect data platform: one press captures 4 synchronized views per station (Rust, FastAPI, React); the first design was simplified by removing two services."
+        ],
+        "logo": "assets/logos/tms.svg",
+        "logo_dark": "assets/logos/tms.svg"
+      }
+    ]
+  },
+  "proof": {
+    "title": "Capabilities & credentials",
+    "items": [
+      "Computer vision: detection, segmentation, anomaly detection, tracking",
+      "LLM agents: SFT data, LoRA fine-tuning, vLLM serving",
+      "Medical imaging and graph neural networks",
+      "Model optimisation: ONNX Runtime, OpenVINO, CPU-only serving",
+      "System design: Rust, FastAPI, React, MongoDB, MinIO",
+      "Claude Code: spec-first prompts, skills, tests first, reviewer agent and human review",
+      "M.Sc. Computer Science (research), Industrial University of Ho Chi Minh City, 2025 — present",
+      "B.Sc. Data Science, Industrial University of Ho Chi Minh City, 2020 — 2025"
+    ]
+  },
+  "open_source": {
+    "title": "Public code",
+    "items": [
+      {
+        "name": "mammo-density-classification",
+        "summary": "Code for the breast density paper: DICOM preprocessing, superpixel graphs, multi-scale GNN training and patient-level inference.",
+        "url": "https://github.com/vhmtri2401/mammo-density-classification",
+        "language": "Python"
+      },
+      {
+        "name": "ROI-Module",
+        "summary": "Breast ROI detector for mammograms: YOLOX converted to TensorRT, with DICOM and PNG cropping.",
+        "url": "https://github.com/vhmtri2401/ROI-Module",
+        "language": "Python"
+      }
+    ]
+  },
+  "contact": {
+    "heading": "Let's talk about vision, agents or medical imaging.",
+    "summary": "Email vhmtri2401@gmail.com or connect on LinkedIn.",
+    "primary_cta": {
+      "label": "Connect on LinkedIn",
+      "url": "https://www.linkedin.com/in/tr%C3%AD-v%C3%B5-2a03bb39a/"
+    },
+    "social_links": [
+      {
+        "name": "GitHub",
+        "url": "https://github.com/vhmtri2401"
+      },
+      {
+        "name": "LinkedIn",
+        "url": "https://www.linkedin.com/in/tr%C3%AD-v%C3%B5-2a03bb39a/"
+      }
+    ]
+  },
+  "footer": {
+    "copyright": "Vo Hoang Minh Tri",
+    "show_built_with": true,
+    "built_with_text": "Built with the Developer Portfolio v2 engine."
+  }
+}
